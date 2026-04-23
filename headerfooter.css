@@ -1,0 +1,182 @@
+/* Reset and Global Styles */
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+/* Header Styles */
+header {
+    background-color: #3dc849;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+/* Logo Styles */
+.logo {
+    order: 1; /* Position at the start (top-left) */
+}
+
+/* Search Styles */
+.search-container {
+    display: flex;
+    align-items: center;
+    order: 2; /* Position in the middle (center) */
+}
+
+/* Profile Link Styles */
+.profile {
+    order: 3; /* Position at the end (top-right) */
+}
+
+/* Other CSS styles (unchanged) */
+
+/* Responsive Styles for Header */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    /* Add media query styles for centering on smaller screens if needed */
+}
+
+
+
+/* Header Styles */
+header {
+    background-color:  #3dc849;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+/* Logo Styles */
+.logo a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation Styles */
+nav {
+    flex-grow: 1;
+    text-align: center;
+}
+
+/* Search Styles */
+.search-container {
+    display: flex;
+    align-items: center; /* Vertically center elements */
+}
+
+.search-box {
+    width: 150px; /* Adjust the width as needed */
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 5px; /* Reduced margin */
+}
+
+.search-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 8px; /* Reduced padding */
+    cursor: pointer;
+}
+
+
+/* Profile Link Styles */
+.profile a {
+    text-decoration: none;
+    color: #0a1016;
+    font-weight: bold;
+}
+
+/* Responsive Styles for Header */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-container {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .search-box {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .search-button {
+      
+        margin-top: 10px;
+    }
+}
+
+/* Footer Styles */
+.site-footer {
+    background-color:  #3dc849;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    bottom: 0;
+}
+
+/* Footer Paragraph Styles */
+.site-footer p {
+    margin: 0;
+}
+
+/* Responsive Styles for Footer */
+@media screen and (max-width: 768px) {
+    .site-footer {
+        padding: 10px;
+    }
+}
+
+
+/* Mobile-specific styles for header */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Place the logo on the top left */
+    .logo {
+        order: 1; /* Position at the start (top-left) */
+    }
+
+    /* Center the search container */
+    .search-container {
+        order: 2; /* Position in the middle (center) */
+        flex-grow: 1; /* Expand to take available space */
+        text-align: center;
+    }
+
+    /* Adjust the search box width for smaller screens */
+    .search-box {
+        width: 80%; /* You can adjust the width as needed */
+    }
+
+    /* Place the profile link on the top right */
+    .profile {
+        order: 3; /* Position at the end (top-right) */
+        text-align: right; /* Align text to the right within the profile div */
+    }
+}

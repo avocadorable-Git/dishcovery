@@ -1,0 +1,154 @@
+
+.welcome-section {
+    background-color: #f1f1f1;
+    padding: 15px;
+  }
+  
+  .welcome-box {
+    text-align: center;
+  }
+  
+  .welcome-box h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .welcome-box h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .answer-options {
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+   
+  }
+  
+  .answer-options a {
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 24px;
+  }
+  
+  /* Styles for the Menu */
+  .menu {
+    overflow: auto;
+    background-color: #333;
+    padding: 10px 0;
+  }
+  
+  .menuitem {
+    float: left;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+  }
+  
+  .menuitem:hover {
+    background-color: #0c7cd5;
+  }
+  
+  /* Styles for the Main Content */
+  .main {
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .main p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  /* Styles for Posts */
+  .post {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+  }
+  
+  .post img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .post p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  /* Styles for Like and Comment Section */
+  .actions-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .like-form, .comment-form {
+    display: flex;
+    align-items: center;
+  }
+  
+  .like-form button, .comment-form button {
+    background-color: skyblue;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+    padding: 2px;
+    font-family: monospace;
+    
+  }
+  
+  .like-count, .comment-count {
+    font-size: 16px;
+  }
+  
+  .comment-form textarea {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+  
+  /* Styles for Right Sidebar */
+/* Quick Links Styles */
+.right {
+  background-color: #f1f1f1;
+  padding: 20px;
+  text-align: center;
+}
+
+.right h2 {
+  color: #333;
+  font-size: 20px;
+}
+
+.right p {
+  margin: 10px 0;
+}
+
+.right a {
+  text-decoration: none;
+  color: #007bff; /* Blue color for links */
+  font-weight: bold;
+}
+
+/* Footer Bar Styles */
+.footer-bar {
+  background-color: #3dc849;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+ 
+  bottom: 0;
+}
+

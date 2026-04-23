@@ -1,0 +1,71 @@
+/* Styles for Search Results Section */
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto 20px;
+    width: 1000px;
+}
+
+.post {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: calc(33.33% - 20px); /* Adjust the width as needed for your layout */
+    box-sizing: border-box;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto 20px;
+    width: 800px;
+}
+
+.post img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.post p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.post strong {
+    font-weight: bold;
+}
+
+/* Responsive Styles for Search Results Section */
+@media screen and (max-width: 768px) {
+    .main {
+        justify-content: center;
+    }
+
+    .post {
+        width: calc(50% - 20px); /* Adjust the width for smaller screens */
+    }
+    
+    /* Add additional styles as needed for smaller screens */
+}

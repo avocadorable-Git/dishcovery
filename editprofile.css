@@ -1,0 +1,51 @@
+/* Container for the edit profile section */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Edit profile box */
+.edit-profile-box {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Edit profile title */
+.edit-profile-box h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Form label styles */
+.edit-profile-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Input field styles */
+.edit-profile-form input[type="text"],
+.edit-profile-form input[type="email"],
+.edit-profile-form input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Save button styles */
+.edit-profile-form button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+

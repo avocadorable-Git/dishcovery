@@ -1,0 +1,53 @@
+/* Edit Comment Form Styles */
+.edit-comment-form {
+    max-width: 700px;
+
+    margin: 0 auto;
+    padding: 18px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    
+    
+}
+
+.edit-comment-form h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.edit-comment-form textarea {
+    width: 90%;
+    padding: 10px;
+    
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    resize: vertical;
+}
+
+.edit-comment-form input[type="hidden"],
+.edit-comment-form input[type="submit"] {
+    display: block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #2196f3;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.edit-comment-form input[type="submit"]:hover {
+    background-color: #0e76a8;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .edit-comment-form {
+        width: 90%;
+    }
+}

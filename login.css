@@ -1,0 +1,95 @@
+
+        /* Styles for the Unique Login Container */
+        .unique-login-container {
+            max-width: 500px;
+            margin: auto;
+            padding: 100px;
+            background-color: #fff;
+            box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .unique-login-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .unique-login-container .error-message {
+            color: #ff4136;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .unique-login-container .input-group {
+            margin-bottom: 20px;
+        }
+
+        .unique-login-container .input-label {
+            margin-bottom: 5px;
+            color: #666;
+        }
+
+        .unique-login-container .input-text {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            background-color: #f2f2f2;
+            font-size: 16px;
+            color: #333;
+            width: 100%;
+        }
+
+        .unique-login-container .input-text:focus {
+            outline: none;
+            box-shadow: 0 0 5px #2196f3;
+        }
+
+        .unique-login-container .submit-button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            background-color: #2196f3;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .unique-login-container .submit-button:hover {
+            background-color: #0c7cd5;
+        }
+
+        .unique-login-container .or-line {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .unique-login-container .or-line::before,
+        .unique-login-container .or-line::after {
+            content: "";
+            flex: 1;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .unique-login-container .or-line .or-text {
+            display: inline-block;
+            padding: 0 10px;
+            color: #ccc;
+            font-weight: bold;
+        }
+
+        .unique-login-container .signup-link {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .unique-login-container .signup-link a {
+            color: #2196f3;
+        }
+    

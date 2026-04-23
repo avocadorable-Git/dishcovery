@@ -1,0 +1,74 @@
+/* User Profile Box */
+.user-profile-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto 20px;
+    max-width: 200px; 
+    height: 350px;
+}
+
+/* Profile Picture */
+.profile-picture img {
+   
+    max-height: 100px; 
+    border-radius: 50%;
+    margin: 10px auto;
+    display: block;
+}
+
+/* Edit Profile Button */
+.edit-profile-button {
+    position: absolute;
+    top: 308px;
+    padding: 5px 10px;
+    font-size: 15px;
+}
+
+.edit-posts-section{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+   
+    
+}
+
+.post-container{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto 20px;
+    width: 1300px;
+}
+
+.post{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto 20px;
+    width: 1000px;
+}
